@@ -4,14 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="script.js" defer></script>
-    <title>Projekti 2</title>
+    <title>JunaAikataulut</title>
 </head>
 <body>
-    <h1>Projekti 2</h1>
-    <input type="text" id="" placeholder="">
-    <button id="searchButton">Submit</button>
-    
-    <div> id="result"</div>
+    <div class="min-h-screen bg-slate-950 text-white p-8">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h1 class="text-center text-3xl font-bold mb-2">
+                Juna Aikataulut
+            </h1>
+
+            <div class="max-w-sm mx-auto">
+
+    <div class="flex gap-2">
+        <select id="station"
+            class="flex-1 min-w-0 px-3 py-2.5 bg-slate-800 border border-slate-600 text-white text-sm rounded-lg shadow-sm">
+            <option value="HKI">Helsinki</option>
+            <option value="TKU">Turku</option>
+            <option value="TPE">Tampere</option>
+            <option value="PSL">Pasila</option>
+
+        </select>
+
+        <button id="searchBtn"
+            class="shrink-0 text-white bg-slate-800 bg-brand hover:bg-brand-strong font-medium rounded-lg text-sm px-4 py-2.5 rounded-base">
+            Search
+        </button>
+    </div>
+
+</div>
+
+<br>
+
+<div id="status"></div>
+
+            <div class="bg-slate-900 rounded-xl p-6 shadow-lg">
+
+                <h2 class="text-xl font-semibold mb-4">
+                    Train timetable
+                </h2>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full text-left">
+
+                        <thead>
+                            <tr class="text-slate-400 border-b border-slate-700">
+                                <th class="p-4">Juna</th>
+                                <th class="p-4">Asema</th>
+                                <th class="p-4">Aikataulu</th>
+                                <th class="p-4">Toteutunut</th>
+                                <th class="p-4">Raide</th>
+                                <th class="p-4">Myöhässä</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="results">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 </body>
 </html>

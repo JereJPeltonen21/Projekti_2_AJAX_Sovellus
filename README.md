@@ -16,7 +16,7 @@ Sivulla pystyy katsomaan junian aikataulua neljältä asemalta.
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [JunaAikataulu](https://yourusername.github.io/your-repository/)
+- **Julkaistu sovellus:** [JunaAikataulu](https://jerejpeltonen21.github.io/Projekti_2_AJAX_Sovellus/)
 - **GitHub-repositorio:** [Projekti_2_AJAX_Sovellus](https://github.com/JereJPeltonen21/Projekti_2_AJAX_Sovellus)
 - **Projektin videoesittely:** [Projekti 2 video](https://youtu.be/wFT5pM5UfTI)
 
@@ -38,17 +38,17 @@ Tässä projektissa käytetään Fintraffic Digitraffic -API Suomen rautatieliik
 
 APIn kautta haetaan seuraavia tietoja:
 
-Juna-aikataulut
+- Juna-aikataulut
 
-Junien numerot ja tyypit
+- Junien numerot ja tyypit
 
-Asematiedot
+- Asematiedot
 
-Suunnitellut ja toteutuneet saapumis- ja lähtöajat
+- Suunnitellut ja toteutuneet saapumis- ja lähtöajat
 
-Laituri- ja raidetiedot
+- Laituri- ja raidetiedot
 
-Junien myöhästymiset (jos saatavilla)
+- Junien myöhästymiset (jos saatavilla)
 
 ## Sovelluksen käyttö
 
@@ -89,10 +89,14 @@ Valitse asema dropdown menusta aseman, sitten sivu Digitraffic sivulta tulevien/
 
 ## Lähteet ja kiitokset
 
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
 - API: Digitraffix
 - API:n dokumentaatio: https://www.digitraffic.fi/rautatieliikenne/
+- [Flowbite](https://flowbite.com/)
+    - https://flowbite.com/docs/forms/select/
+    - https://flowbite.com/docs/typography/headings/
+    - https://flowbite.com/docs/components/buttons/
+- [tailwindcss](https://v3.tailwindcss.com/)
+    - https://v3.tailwindcss.com/docs/text-align
 - Käytetty tekoälytyökalu: ChatGPT
   - Miten työkalua käytettiin: Projektissa käytin ChatGPT scriptien kanssa, virheiden korjaamiseen ja miten tailwind toimii.
 
